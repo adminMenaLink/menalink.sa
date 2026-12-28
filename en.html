@@ -240,14 +240,7 @@ header .wrap{min-height:60px}header .brand svg{height:50px}
 .bg::after{background:linear-gradient(0deg,#0b1a54 0,#0b1a54 max(0px,calc(100% - min(56svh,460px))),rgba(11,26,84,.75) calc(100% - 250px),rgba(11,26,84,0) calc(100% - 110px))}
 .hero p{font-size:16px}.hero .btn{padding:0 16px;font-size:14.5px}
 }
-/* ===== property request + authorities strip ===== */
-.finder{margin-top:16px;border-radius:20px;padding:24px;background:#fff;box-shadow:0 14px 44px rgba(37,87,232,.12),inset 0 0 0 1.5px var(--pale);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;scroll-margin-top:100px}
-.finder>div:first-child{grid-column:1/-1}.finder h3{margin-bottom:2px}.finder>div:first-child p{color:var(--gray);font-size:15px}
-.finder fieldset{border:0;margin:0;padding:0;grid-column:span 2;display:flex;flex-wrap:wrap;gap:8px;align-content:start}.finder legend{padding:0;margin-bottom:6px;font-size:15px;font-weight:500}
-.finder .opt{display:block;position:relative;flex:1}.finder .opt input{position:absolute;inset:0;opacity:0;min-height:0;cursor:pointer}
-.finder .opt span{display:grid;place-items:center;min-height:48px;padding:0 12px;border-radius:12px;box-shadow:inset 0 0 0 1.5px var(--pale);font-weight:600;font-size:15px;text-align:center}
-.finder .opt input:checked+span{background:var(--blue);color:#fff;box-shadow:none}.finder .opt input:focus-visible+span{outline:3px solid var(--sky);outline-offset:2px}
-.finder label:not(.opt){grid-column:span 1}.finder .btn{align-self:end;justify-content:center;min-height:48px}
+/* ===== authorities strip ===== */
 .gband{background:#fff;padding-block:30px;overflow:hidden;border-block:1px solid var(--pale)}
 .gband h2{font-size:18px;text-align:center;margin-bottom:16px}
 .mq{display:flex;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
@@ -256,7 +249,6 @@ header .wrap{min-height:60px}header .brand svg{height:50px}
 @keyframes mq{to{transform:translateX(var(--mv))}}[dir=rtl]{--mv:100%}[dir=ltr]{--mv:-100%}
 @media(prefers-reduced-motion:no-preference){.mq .gl{animation:mq 42s linear infinite}.mq:hover .gl{animation-play-state:paused}}
 @media(prefers-reduced-motion:reduce){.mq .gl{flex:1;flex-wrap:wrap;justify-content:center}.mq .gl+.gl{display:none}}
-@media(max-width:860px){.finder{grid-template-columns:repeat(2,minmax(0,1fr));padding:20px}.finder fieldset,.finder .btn{grid-column:1/-1}.finder label:not(.opt):last-of-type{grid-column:1/-1}}
 @media(max-width:420px){.pair{grid-template-columns:1fr}}
 </style>
 </head>
@@ -282,7 +274,6 @@ header .wrap{min-height:60px}header .brand svg{height:50px}
 <h2>We find the right property for you in Saudi Arabia</h2>
 <p class="lead">Real estate brokerage is one of our core services. Tell us what you are looking for and we do the searching.</p>
 <div class="prop"><div class="pc "><i class="fa-solid fa-house-chimney bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-house-chimney"></i></span><h3>A home for you and your family</h3><p>We search for a property that suits you and your family, based on the city, size and budget you set.</p><a class="btn" href="https://wa.me/966540601506?text=Hello%2C%20I%20am%20looking%20for%20a%20home%20for%20me%20and%20my%20family%20in%20Saudi%20Arabia" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Start on WhatsApp</a></div><div class="pc inv"><i class="fa-solid fa-chart-line bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-chart-line"></i></span><h3>An investment property</h3><p>We search for an investment property in Saudi Arabia that fits your goals and budget.</p><a class="btn" href="https://wa.me/966540601506?text=Hello%2C%20I%20am%20looking%20for%20an%20investment%20property%20in%20Saudi%20Arabia" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Start on WhatsApp</a></div></div>
-<form class="finder" id="finder" data-hi="Hello, I am looking for a property in Saudi Arabia"><div><h3>Request a property in under a minute</h3><p>Choose what you need and we prepare a WhatsApp message with the details.</p></div><fieldset><legend>Purpose</legend><label class="opt"><input type="radio" name="goal" value="Home for my family" checked><span>Home for my family</span></label><label class="opt"><input type="radio" name="goal" value="Investment"><span>Investment</span></label></fieldset><fieldset><legend>Request</legend><label class="opt"><input type="radio" name="deal" value="Buy" checked><span>Buy</span></label><label class="opt"><input type="radio" name="deal" value="Rent"><span>Rent</span></label></fieldset><label>Property type<select name="ptype"><option>Apartment</option><option>Villa</option><option>Land</option><option>Building</option><option>Office or shop</option><option>Not sure yet</option></select></label><label>City or district<input name="city" placeholder="e.g. North Riyadh"></label><label>Approximate budget<input name="budget" placeholder="In Saudi riyals"></label><button class="btn" type="submit"><i class="fa-brands fa-whatsapp"></i>Send request</button></form>
 <h3 class="sub">Also among our core services</h3>
 <div class="prop"><div class="pc lt"><i class="fa-solid fa-file-signature bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-file-signature"></i></span><h3>Company Formation &amp; Licensing</h3><p>For Saudi and foreign investors: MISA licences, commercial registration, articles of association and government registrations.</p><a class="btn" href="https://wa.me/966540601506?text=Hello%2C%20I%20would%20like%20help%20setting%20up%20a%20company%20in%20Saudi%20Arabia" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Ask on WhatsApp</a></div><div class="pc lt"><i class="fa-solid fa-passport bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-passport"></i></span><h3>Premium Residency</h3><p>For investors and families: choosing the right category, preparing documents and following up until approval.</p><a class="btn" href="https://wa.me/966540601506?text=Hello%2C%20I%20would%20like%20help%20with%20Saudi%20Premium%20Residency" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Ask on WhatsApp</a></div></div>
 </div></section>
@@ -385,11 +376,6 @@ const icon=()=>{b.innerHTML='<i class="fa-solid fa-'+(v.paused?'play':'pause')+'
 v.addEventListener('play',icon);v.addEventListener('pause',icon);
 b.onclick=()=>{stop=!v.paused;stop?v.pause():v.play().catch(()=>{})};
 if(!stop)v.play().catch(()=>{});icon();
-const F=document.getElementById('finder');
-F.onsubmit=e=>{e.preventDefault();const L=[F.dataset.hi],d=new FormData(F);
-F.querySelectorAll('fieldset').forEach(x=>L.push(x.querySelector('legend').textContent+': '+x.querySelector(':checked').value));
-F.querySelectorAll('label:not(.opt)').forEach(x=>{const i=x.querySelector('input,select');if(i.value.trim())L.push(x.firstChild.textContent+': '+i.value.trim())});
-window.open('https://wa.me/966540601506?text='+encodeURIComponent(L.join('\n')),'_blank','noopener')};
 const m=document.querySelector('.menu'),n=document.querySelector('header nav');
 const open=o=>{n.classList.toggle('open',o);m.setAttribute('aria-expanded',o)};
 m.onclick=()=>open(!n.classList.contains('open'));n.onclick=()=>open(false);

@@ -240,14 +240,7 @@ header .wrap{min-height:60px}header .brand svg{height:50px}
 .bg::after{background:linear-gradient(0deg,#0b1a54 0,#0b1a54 max(0px,calc(100% - min(56svh,460px))),rgba(11,26,84,.75) calc(100% - 250px),rgba(11,26,84,0) calc(100% - 110px))}
 .hero p{font-size:16px}.hero .btn{padding:0 16px;font-size:14.5px}
 }
-/* ===== property request + authorities strip ===== */
-.finder{margin-top:16px;border-radius:20px;padding:24px;background:#fff;box-shadow:0 14px 44px rgba(37,87,232,.12),inset 0 0 0 1.5px var(--pale);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;scroll-margin-top:100px}
-.finder>div:first-child{grid-column:1/-1}.finder h3{margin-bottom:2px}.finder>div:first-child p{color:var(--gray);font-size:15px}
-.finder fieldset{border:0;margin:0;padding:0;grid-column:span 2;display:flex;flex-wrap:wrap;gap:8px;align-content:start}.finder legend{padding:0;margin-bottom:6px;font-size:15px;font-weight:500}
-.finder .opt{display:block;position:relative;flex:1}.finder .opt input{position:absolute;inset:0;opacity:0;min-height:0;cursor:pointer}
-.finder .opt span{display:grid;place-items:center;min-height:48px;padding:0 12px;border-radius:12px;box-shadow:inset 0 0 0 1.5px var(--pale);font-weight:600;font-size:15px;text-align:center}
-.finder .opt input:checked+span{background:var(--blue);color:#fff;box-shadow:none}.finder .opt input:focus-visible+span{outline:3px solid var(--sky);outline-offset:2px}
-.finder label:not(.opt){grid-column:span 1}.finder .btn{align-self:end;justify-content:center;min-height:48px}
+/* ===== authorities strip ===== */
 .gband{background:#fff;padding-block:30px;overflow:hidden;border-block:1px solid var(--pale)}
 .gband h2{font-size:18px;text-align:center;margin-bottom:16px}
 .mq{display:flex;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
@@ -256,7 +249,6 @@ header .wrap{min-height:60px}header .brand svg{height:50px}
 @keyframes mq{to{transform:translateX(var(--mv))}}[dir=rtl]{--mv:100%}[dir=ltr]{--mv:-100%}
 @media(prefers-reduced-motion:no-preference){.mq .gl{animation:mq 42s linear infinite}.mq:hover .gl{animation-play-state:paused}}
 @media(prefers-reduced-motion:reduce){.mq .gl{flex:1;flex-wrap:wrap;justify-content:center}.mq .gl+.gl{display:none}}
-@media(max-width:860px){.finder{grid-template-columns:repeat(2,minmax(0,1fr));padding:20px}.finder fieldset,.finder .btn{grid-column:1/-1}.finder label:not(.opt):last-of-type{grid-column:1/-1}}
 @media(max-width:420px){.pair{grid-template-columns:1fr}}
 </style>
 </head>
@@ -282,7 +274,6 @@ header .wrap{min-height:60px}header .brand svg{height:50px}
 <h2>نبحث لك عن العقار المناسب في السعودية</h2>
 <p class="lead">الوساطة العقارية من أهم خدماتنا: أخبرنا بما تبحث عنه، ونتولى البحث عنك.</p>
 <div class="prop"><div class="pc "><i class="fa-solid fa-house-chimney bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-house-chimney"></i></span><h3>سكن لك ولأسرتك</h3><p>نبحث عن عقار مناسب لك ولأسرتك حسب المدينة والمساحة والميزانية التي تحددها.</p><a class="btn" href="https://wa.me/966540601506?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%AD%D8%AB%20%D8%B9%D9%86%20%D8%B9%D9%82%D8%A7%D8%B1%20%D8%B3%D9%83%D9%86%D9%8A%20%D9%85%D9%86%D8%A7%D8%B3%D8%A8%20%D9%84%D9%8A%20%D9%88%D9%84%D8%A3%D8%B3%D8%B1%D8%AA%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>اطلب البحث عبر واتساب</a></div><div class="pc inv"><i class="fa-solid fa-chart-line bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-chart-line"></i></span><h3>عقار استثماري</h3><p>نبحث لك عن عقار استثماري في السعودية يناسب أهدافك وميزانيتك.</p><a class="btn" href="https://wa.me/966540601506?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%A8%D8%AD%D8%AB%20%D8%B9%D9%86%20%D8%B9%D9%82%D8%A7%D8%B1%20%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>اطلب البحث عبر واتساب</a></div></div>
-<form class="finder" id="finder" data-hi="السلام عليكم، أبحث عن عقار في السعودية"><div><h3>اطلب عقارك في أقل من دقيقة</h3><p>حدّد ما تبحث عنه، ونجهّز لك رسالة واتساب بالتفاصيل.</p></div><fieldset><legend>الغرض</legend><label class="opt"><input type="radio" name="goal" value="سكن لي ولأسرتي" checked><span>سكن لي ولأسرتي</span></label><label class="opt"><input type="radio" name="goal" value="استثمار"><span>استثمار</span></label></fieldset><fieldset><legend>نوع الطلب</legend><label class="opt"><input type="radio" name="deal" value="شراء" checked><span>شراء</span></label><label class="opt"><input type="radio" name="deal" value="إيجار"><span>إيجار</span></label></fieldset><label>نوع العقار<select name="ptype"><option>شقة</option><option>فيلا</option><option>أرض</option><option>عمارة</option><option>مكتب أو محل تجاري</option><option>غير محدد</option></select></label><label>المدينة أو الحي<input name="city" placeholder="مثال: شمال الرياض"></label><label>الميزانية التقريبية<input name="budget" placeholder="بالريال السعودي"></label><button class="btn" type="submit"><i class="fa-brands fa-whatsapp"></i>أرسل الطلب</button></form>
 <h3 class="sub">ومن خدماتنا الأساسية أيضاً</h3>
 <div class="prop"><div class="pc lt"><i class="fa-solid fa-file-signature bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-file-signature"></i></span><h3>تأسيس الشركات والتراخيص</h3><p>للمستثمرين السعوديين والأجانب: تراخيص وزارة الاستثمار، والسجل التجاري، وعقد التأسيس، والتسجيلات الحكومية.</p><a class="btn" href="https://wa.me/966540601506?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3%20%D8%B4%D8%B1%D9%83%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>اطلب الخدمة عبر واتساب</a></div><div class="pc lt"><i class="fa-solid fa-passport bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-passport"></i></span><h3>الإقامة المميزة</h3><p>للمستثمرين والعائلات: اختيار الفئة المناسبة، وتجهيز المستندات، والمتابعة حتى الاعتماد.</p><a class="btn" href="https://wa.me/966540601506?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%A7%D9%84%D8%A5%D9%82%D8%A7%D9%85%D8%A9%20%D8%A7%D9%84%D9%85%D9%85%D9%8A%D8%B2%D8%A9%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>اطلب الخدمة عبر واتساب</a></div></div>
 </div></section>
@@ -385,11 +376,6 @@ const icon=()=>{b.innerHTML='<i class="fa-solid fa-'+(v.paused?'play':'pause')+'
 v.addEventListener('play',icon);v.addEventListener('pause',icon);
 b.onclick=()=>{stop=!v.paused;stop?v.pause():v.play().catch(()=>{})};
 if(!stop)v.play().catch(()=>{});icon();
-const F=document.getElementById('finder');
-F.onsubmit=e=>{e.preventDefault();const L=[F.dataset.hi],d=new FormData(F);
-F.querySelectorAll('fieldset').forEach(x=>L.push(x.querySelector('legend').textContent+': '+x.querySelector(':checked').value));
-F.querySelectorAll('label:not(.opt)').forEach(x=>{const i=x.querySelector('input,select');if(i.value.trim())L.push(x.firstChild.textContent+': '+i.value.trim())});
-window.open('https://wa.me/966540601506?text='+encodeURIComponent(L.join('\n')),'_blank','noopener')};
 const m=document.querySelector('.menu'),n=document.querySelector('header nav');
 const open=o=>{n.classList.toggle('open',o);m.setAttribute('aria-expanded',o)};
 m.onclick=()=>open(!n.classList.contains('open'));n.onclick=()=>open(false);
