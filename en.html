@@ -140,64 +140,160 @@ footer .brand{color:#fff;margin:0}
 footer a{color:#cfe3f1}
 footer .fl{display:flex;flex-wrap:wrap;gap:4px 18px}footer .fl a{text-decoration:none;padding:6px 0}
 footer .fc{display:flex;flex-direction:column;gap:4px}
+
+/* ===== modern layer ===== */
+header{top:12px;background:none;border:0;backdrop-filter:none;padding-inline:max(3vw,12px);margin-top:12px}
+header .wrap{max-width:1300px;min-height:76px;padding-inline:22px;background:rgba(255,255,255,.95);border-radius:26px;box-shadow:0 12px 40px rgba(8,20,66,.2);backdrop-filter:blur(12px)}
+header .brand svg{height:68px}
+nav a{transition:background .2s,color .2s}
+.menu{display:none;width:46px;height:46px;border:0;border-radius:14px;background:var(--ice);color:var(--blue);font-size:19px;cursor:pointer}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#0d1c55;margin-top:-88px;padding-top:150px;min-height:min(100svh,900px);display:grid;align-items:center}
+.hero .wrap{display:block;width:100%}
+.hero .copy{max-width:640px}
+.bg{position:absolute;inset:0;z-index:-1}
+.bg video{width:100%;height:100%;object-fit:cover;object-position:26% 60%;display:block}
+[dir=ltr] .bg video{transform:scaleX(-1)}
+.bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to var(--side),rgba(7,17,58,.88),rgba(9,24,84,.7) 38%,rgba(9,24,84,.08) 74%),linear-gradient(0deg,rgba(7,17,58,.55),transparent 30%)}
+[dir=rtl]{--side:left}[dir=ltr]{--side:right}
+.hero h1{color:#fff;font-size:clamp(33px,4.9vw,60px);line-height:1.3;text-wrap:balance}
+[dir=ltr] .hero h1{line-height:1.14}
+.hero p{color:#e4ecff;font-size:19px}
+.hero .facts{color:#fff}
+.hero .facts span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(8px);border-radius:999px;padding:8px 16px}
+.hero .facts{gap:10px}
+.hero .btn.ghost{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6)}
+.hero .btn.ghost:hover{background:rgba(255,255,255,.22)}
+.btn{transition:transform .2s,background .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px)}
+.play{position:absolute;bottom:26px;inset-inline-end:max(5vw,92px);display:flex;align-items:center;gap:10px;color:#fff;font-weight:600;font-size:15px}
+.play button{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.5);background:rgba(7,17,58,.5);color:#fff;cursor:pointer}
+@media(prefers-reduced-motion:no-preference){
+.hero .copy>*{animation:up .8s both cubic-bezier(.2,.7,.2,1)}.hero .copy>:nth-child(2){animation-delay:.12s}.hero .copy>:nth-child(3){animation-delay:.24s}.hero .copy>:nth-child(4){animation-delay:.36s}
+@keyframes up{from{opacity:0;transform:translateY(26px)}}
+.rv{opacity:0;transform:translateY(28px)}.rv.in{opacity:1;transform:none;transition:opacity .7s,transform .7s cubic-bezier(.2,.7,.2,1)}
+}
+.card{position:relative;overflow:hidden;border:1px solid transparent;transition:transform .25s,box-shadow .25s}
+.card::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--blue),var(--sky));transform:scaleX(0);transition:transform .35s}
+.card:hover{transform:translateY(-6px);box-shadow:0 22px 50px rgba(37,87,232,.16)}.card:hover::before{transform:none}
+.card i{transition:background .25s,color .25s}.card:hover i{background:var(--blue);color:#fff}
+.sec div,.tr div{transition:border-color .2s,box-shadow .2s}.sec div:hover{border-color:var(--sky);box-shadow:0 10px 26px rgba(30,200,230,.16)}
+.vm .v30,.why{background:linear-gradient(135deg,#1a3fb8,var(--blue) 55%,#1b8fe0)}
+.fab{width:54px;height:54px;font-size:28px}
+.dock{position:fixed;bottom:84px;inset-inline-end:20px;z-index:6;display:grid;gap:10px;justify-items:center;width:54px}
+.dock a{width:46px;height:46px;border-radius:50%;background:#fff;color:var(--blue);display:grid;place-items:center;font-size:18px;text-decoration:none;box-shadow:0 8px 24px rgba(8,20,66,.2)}
+.dock a:hover{background:var(--blue);color:#fff}
+/* property */
+.prop{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.pc{position:relative;overflow:hidden;border-radius:28px;padding:clamp(26px,3vw,42px);display:flex;flex-direction:column;align-items:flex-start;min-height:330px;color:#fff;background:linear-gradient(150deg,#12298a,var(--blue) 60%,#1b8fe0);transition:transform .25s,box-shadow .25s}
+.pc.inv{background:linear-gradient(150deg,#0a1646,#12308f 60%,#0f7fa6)}
+.pc:hover{transform:translateY(-6px);box-shadow:0 26px 60px rgba(37,87,232,.28)}
+.pc .bigi{position:absolute;inset-inline-end:-14px;bottom:-26px;font-size:190px;opacity:.13}
+.pc .ic{width:58px;height:58px;border-radius:18px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-size:24px;margin-bottom:22px}
+.pc h3{color:#fff;font-size:clamp(23px,2.3vw,30px);line-height:1.35}
+.pc p{color:#e4ecff;margin:10px 0 28px;max-width:44ch;position:relative}
+.pc .btn{margin-top:auto;background:#fff;color:var(--blue);position:relative}.pc .btn:hover{background:var(--pale)}
+.sub{margin:44px 0 18px;font-size:clamp(21px,2.1vw,27px)}
+.pc.lt{background:var(--ice);color:var(--ink);min-height:270px;box-shadow:inset 0 0 0 1.5px var(--pale)}
+.pc.lt h3{color:var(--ink)}.pc.lt p{color:var(--gray)}.pc.lt .ic{background:var(--blue);color:#fff}.pc.lt .bigi{color:var(--blue);opacity:.07}
+.pc.lt .btn{background:var(--blue);color:#fff}.pc.lt .btn:hover{background:#1b45c4}
+@media(max-width:760px){.prop{grid-template-columns:minmax(0,1fr)}.pc{min-height:0}}
+@media(max-width:860px){
+header .wrap{gap:10px;padding-inline:16px;min-height:70px}header .brand svg{height:60px}
+.menu{display:block}
+header nav.open{display:grid;position:absolute;top:calc(100% + 8px);inset-inline:max(3vw,12px);background:#fff;border-radius:22px;padding:12px;box-shadow:0 18px 50px rgba(8,20,66,.28)}
+header nav.open a{padding:13px 16px;font-size:17px}
+.hero{padding-top:min(40svh,330px);min-height:0;padding-bottom:96px}
+.bg video{height:min(68svh,560px);object-position:24% 50%}
+.bg::after{background:linear-gradient(0deg,#0b1a54 0,#0b1a54 max(0px,calc(100% - min(68svh,560px))),rgba(11,26,84,.75) calc(100% - 320px),rgba(11,26,84,0) calc(100% - 150px))}
+.hero p{font-size:17px;margin:14px 0 24px}.hero .facts{font-size:14px;margin-top:24px}
+.play{bottom:24px;inset-inline-start:max(5vw,16px);inset-inline-end:auto}
+.dock{display:none}
+}
+/* ===== compact scale ===== */
+body{font-size:16px}
+h2{font-size:clamp(23px,2.3vw,30px);margin-bottom:8px}h3{font-size:17px}
+.band{padding-block:clamp(36px,4.6vw,64px)}.wrap{max-width:1120px}
+.lead{font-size:16px;margin-bottom:24px}
+.btn{min-height:44px;padding:0 20px;font-size:15px;gap:8px}
+header .wrap{max-width:1160px;min-height:64px;border-radius:22px}header .brand svg{height:56px}
+nav a{font-size:14.5px;padding:8px 11px}.lang{font-size:14px;padding:8px 13px}
+.hero{padding-top:130px;min-height:min(88svh,700px)}.hero .copy{max-width:540px}
+.hero h1{font-size:clamp(28px,3.5vw,43px)}.hero p{font-size:16.5px;margin:14px 0 24px}
+.hero .facts{font-size:13.5px;gap:8px;margin-top:24px}.hero .facts span{padding:6px 13px}
+.play button{width:44px;height:44px;font-size:13px}
+.prop{gap:16px}.sub{margin:28px 0 14px;font-size:clamp(18px,1.6vw,21px)}
+.pc,.pc.lt{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;align-content:start;align-items:center;min-height:0;padding:24px;border-radius:20px}
+.pc .ic{width:46px;height:46px;border-radius:14px;font-size:19px;margin:0}.pc h3{font-size:19px}
+.pc p{grid-column:1/-1;align-self:start;font-size:15px;margin:12px 0 18px}.pc .btn{grid-column:1/-1;justify-self:start;align-self:end;min-height:44px;font-size:14.5px;padding:0 18px}
+.pc{grid-template-rows:auto 1fr auto}.pc .bigi{font-size:120px}
+.grid{gap:14px;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr))}.card{padding:20px;border-radius:16px}.card i{width:42px;height:42px;font-size:18px;border-radius:12px;margin-bottom:12px}.card p,.ksa p,.tr p,.wg p,.steps p{font-size:15px}
+.vm div{padding:18px 20px;border-radius:16px}.sec div{padding:13px 16px;font-size:15px}.gl span{padding:8px 15px;font-size:14px}
+.ksa{gap:20px 28px}.ksa i{width:42px;height:42px;font-size:17px}
+.why .big{font-size:clamp(23px,2.5vw,31px)}.wg{gap:20px 30px}.wg i{font-size:19px;margin-bottom:6px}
+.steps div{padding-top:52px}.steps div::before{width:38px;height:38px;font-size:16px}.steps div:not(:last-child)::after{top:18px;inset-inline:48px -8px}
+.tr{gap:14px}.tr div{padding:18px}.faq{max-width:780px}summary{font-size:16px;min-height:50px}
+form{padding:clamp(20px,2.4vw,28px);gap:13px}textarea{min-height:90px}footer .brand svg{height:74px}
+.fab{width:50px;height:50px;font-size:25px}.dock{width:50px;bottom:78px}.dock a{width:44px;height:44px;font-size:16px}
+@media(max-width:900px){.steps div{padding-top:0;padding-inline-start:54px}}
+@media(max-width:860px){
+header .wrap{min-height:60px}header .brand svg{height:50px}
+.hero{padding-top:min(32svh,260px);min-height:0;padding-bottom:84px}.bg video{height:min(56svh,460px)}
+.bg::after{background:linear-gradient(0deg,#0b1a54 0,#0b1a54 max(0px,calc(100% - min(56svh,460px))),rgba(11,26,84,.75) calc(100% - 250px),rgba(11,26,84,0) calc(100% - 110px))}
+.hero p{font-size:16px}.hero .btn{padding:0 16px;font-size:14.5px}
+}
+/* ===== property request + authorities strip ===== */
+.finder{margin-top:16px;border-radius:20px;padding:24px;background:#fff;box-shadow:0 14px 44px rgba(37,87,232,.12),inset 0 0 0 1.5px var(--pale);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;scroll-margin-top:100px}
+.finder>div:first-child{grid-column:1/-1}.finder h3{margin-bottom:2px}.finder>div:first-child p{color:var(--gray);font-size:15px}
+.finder fieldset{border:0;margin:0;padding:0;grid-column:span 2;display:flex;flex-wrap:wrap;gap:8px;align-content:start}.finder legend{padding:0;margin-bottom:6px;font-size:15px;font-weight:500}
+.finder .opt{display:block;position:relative;flex:1}.finder .opt input{position:absolute;inset:0;opacity:0;min-height:0;cursor:pointer}
+.finder .opt span{display:grid;place-items:center;min-height:48px;padding:0 12px;border-radius:12px;box-shadow:inset 0 0 0 1.5px var(--pale);font-weight:600;font-size:15px;text-align:center}
+.finder .opt input:checked+span{background:var(--blue);color:#fff;box-shadow:none}.finder .opt input:focus-visible+span{outline:3px solid var(--sky);outline-offset:2px}
+.finder label:not(.opt){grid-column:span 1}.finder .btn{align-self:end;justify-content:center;min-height:48px}
+.gband{background:#fff;padding-block:30px;overflow:hidden;border-block:1px solid var(--pale)}
+.gband h2{font-size:18px;text-align:center;margin-bottom:16px}
+.mq{display:flex;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq .gl{flex:none;flex-wrap:nowrap;margin:0;padding-inline-end:10px}.mq .gl span{white-space:nowrap;background:var(--ice)}.mq .gl i{color:var(--sky);margin-inline-end:8px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+@keyframes mq{to{transform:translateX(var(--mv))}}[dir=rtl]{--mv:100%}[dir=ltr]{--mv:-100%}
+@media(prefers-reduced-motion:no-preference){.mq .gl{animation:mq 42s linear infinite}.mq:hover .gl{animation-play-state:paused}}
+@media(prefers-reduced-motion:reduce){.mq .gl{flex:1;flex-wrap:wrap;justify-content:center}.mq .gl+.gl{display:none}}
+@media(max-width:860px){.finder{grid-template-columns:repeat(2,minmax(0,1fr));padding:20px}.finder fieldset,.finder .btn{grid-column:1/-1}.finder label:not(.opt):last-of-type{grid-column:1/-1}}
+@media(max-width:420px){.pair{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
 <a class="brand" href="#top" aria-label="MENA LINK"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 521 459" aria-hidden="true" xmlns:c2pa="http://c2pa.org/manifest"><g transform="translate(121.35000000000005 40) scale(2.6) translate(-7.5 -35.5)"><path d="M14 94l24-48 22 44" fill="none" stroke="#2557E8" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 90l24-48 24 48" fill="none" stroke="#1EC8E6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g><path transform="translate(35.00 339.60)" fill="#0f1f3d" d="M85.60000000000001 0.0V-17.8H105.30000000000001V0.0ZM37.300000000000004 0.0Q29.0 0.0 22.9 -2.4000000000000004Q16.8 -4.800000000000001 12.8 -8.850000000000001Q8.8 -12.9 6.9 -18.1Q5.0 -23.3 5.0 -28.900000000000002Q5.0 -34.2 6.55 -39.5Q8.1 -44.800000000000004 11.200000000000001 -49.6L23.200000000000003 -44.2Q21.5 -40.7 20.65 -37.5Q19.8 -34.300000000000004 19.8 -31.400000000000002Q19.8 -27.200000000000003 21.700000000000003 -24.150000000000002Q23.6 -21.1 27.400000000000002 -19.450000000000003Q31.200000000000003 -17.8 37.0 -17.8H78.2V-86.60000000000001H93.60000000000001V0.0ZM105.30000000000001 0.0V-17.8Q106.2 -17.8 106.75 -15.4Q107.30000000000001 -13.0 107.30000000000001 -9.0Q107.30000000000001 -4.9 106.75 -2.45Q106.2 0.0 105.30000000000001 0.0ZM37.7 -40.2V-48.7Q42.400000000000006 -48.7 47.650000000000006 -49.3Q52.900000000000006 -49.9 56.300000000000004 -50.800000000000004L55.400000000000006 -48.4L44.7 -52.50000000000001Q42.0 -53.50000000000001 40.7 -55.35Q39.400000000000006 -57.199999999999996 39.400000000000006 -59.199999999999996Q39.400000000000006 -62.9 41.900000000000006 -66.4Q44.400000000000006 -69.9 48.85000000000001 -72.35000000000001Q53.300000000000004 -74.80000000000001 59.400000000000006 -74.80000000000001V-65.4Q55.2 -65.4 52.1 -63.900000000000006Q49.0 -62.4 47.3 -60.15Q45.6 -57.9 45.6 -55.6L43.1 -62.4L56.60000000000001 -57.199999999999996Q60.0 -55.9 61.300000000000004 -53.9Q62.60000000000001 -51.9 62.60000000000001 -50.300000000000004Q62.60000000000001 -48.4 61.7 -46.65Q60.800000000000004 -44.9 58.25 -43.4Q55.7 -41.9 50.75 -41.05Q45.800000000000004 -40.2 37.7 -40.2ZM105.30000000000001 0.0V-17.8H110.80000000000001Q114.80000000000001 -17.8 116.80000000000001 -18.5Q118.80000000000001 -19.200000000000003 119.60000000000001 -21.050000000000004Q120.4 -22.900000000000002 120.4 -26.1V-51.300000000000004H135.70000000000002V-26.1Q135.70000000000002 -17.8 132.8 -12.0Q129.9 -6.2 124.35000000000001 -3.15Q118.80000000000001 -0.1 110.80000000000001 0.0ZM145.3 0.0Q137.20000000000002 0.0 131.70000000000002 -3.0500000000000003Q126.20000000000002 -6.1000000000000005 123.30000000000001 -11.950000000000001Q120.4 -17.8 120.4 -26.1H135.70000000000002Q135.70000000000002 -22.900000000000002 136.45000000000002 -21.050000000000004Q137.20000000000002 -19.200000000000003 139.3 -18.5Q141.4 -17.8 145.3 -17.8H148.9V0.0ZM148.9 0.0V-17.8Q149.8 -17.8 150.35000000000002 -15.4Q150.9 -13.0 150.9 -9.0Q150.9 -4.9 150.35000000000002 -2.45Q149.8 0.0 148.9 0.0ZM105.30000000000001 0.0Q104.4 0.0 103.85000000000001 -2.45Q103.30000000000001 -4.9 103.30000000000001 -9.0Q103.30000000000001 -13.0 103.85000000000001 -15.4Q104.4 -17.8 105.30000000000001 -17.8ZM127.2 -62.900000000000006Q123.4 -62.900000000000006 120.9 -65.4Q118.4 -67.9 118.4 -71.7Q118.4 -75.60000000000001 120.9 -78.05000000000001Q123.4 -80.5 127.2 -80.5Q131.1 -80.5 133.55 -78.05000000000001Q136.0 -75.60000000000001 136.0 -71.7Q136.0 -67.9 133.55 -65.4Q131.1 -62.900000000000006 127.2 -62.900000000000006ZM148.9 0.0V-17.8H154.4Q158.4 -17.8 160.4 -18.5Q162.4 -19.200000000000003 163.2 -21.050000000000004Q164.0 -22.900000000000002 164.0 -26.1V-51.300000000000004H179.3V-26.1Q179.3 -17.8 176.4 -12.0Q173.5 -6.2 167.95 -3.15Q162.4 -0.1 154.4 0.0ZM188.9 0.0Q180.8 0.0 175.3 -3.0500000000000003Q169.8 -6.1000000000000005 166.9 -11.950000000000001Q164.0 -17.8 164.0 -26.1H179.3Q179.3 -22.900000000000002 180.05 -21.050000000000004Q180.8 -19.200000000000003 182.9 -18.5Q185.0 -17.8 188.9 -17.8H192.5V0.0ZM192.5 0.0V-17.8Q193.4 -17.8 193.95 -15.4Q194.5 -13.0 194.5 -9.0Q194.5 -4.9 193.95 -2.45Q193.4 0.0 192.5 0.0ZM148.9 0.0Q148.0 0.0 147.45 -2.45Q146.9 -4.9 146.9 -9.0Q146.9 -13.0 147.45 -15.4Q148.0 -17.8 148.9 -17.8ZM179.0 24.200000000000003Q175.9 24.200000000000003 173.85000000000002 22.150000000000002Q171.8 20.1 171.8 17.1Q171.8 13.9 173.85000000000002 11.850000000000001Q175.9 9.8 179.0 9.8Q182.10000000000002 9.8 184.15000000000003 11.850000000000001Q186.20000000000002 13.9 186.20000000000002 17.1Q186.20000000000002 20.1 184.15000000000003 22.150000000000002Q182.10000000000002 24.200000000000003 179.0 24.200000000000003ZM162.5 24.200000000000003Q159.4 24.200000000000003 157.35000000000002 22.150000000000002Q155.3 20.1 155.3 17.1Q155.3 13.9 157.35000000000002 11.850000000000001Q159.4 9.8 162.5 9.8Q165.60000000000002 9.8 167.65000000000003 11.850000000000001Q169.70000000000002 13.9 169.70000000000002 17.1Q169.70000000000002 20.1 167.65000000000003 22.150000000000002Q165.60000000000002 24.200000000000003 162.5 24.200000000000003ZM192.5 0.0V-17.8H206.7V-86.60000000000001H222.1V0.0ZM192.5 0.0Q191.6 0.0 191.05 -2.45Q190.5 -4.9 190.5 -9.0Q190.5 -13.0 191.05 -15.4Q191.6 -17.8 192.5 -17.8ZM276.7 0.0V-17.8H288.4V0.0ZM261.9 0.0V-86.60000000000001H277.3V0.0ZM288.4 0.0V-17.8Q289.3 -17.8 289.85 -15.4Q290.4 -13.0 290.4 -9.0Q290.4 -4.9 289.85 -2.45Q289.3 0.0 288.4 0.0ZM288.4 0.0V-17.8H293.9Q297.9 -17.8 299.9 -18.5Q301.9 -19.200000000000003 302.7 -21.050000000000004Q303.5 -22.900000000000002 303.5 -26.1V-51.300000000000004H318.79999999999995V-26.1Q318.79999999999995 -17.8 315.9 -12.0Q313.0 -6.2 307.45 -3.15Q301.9 -0.1 293.9 0.0ZM328.4 0.0Q320.29999999999995 0.0 314.79999999999995 -3.0500000000000003Q309.29999999999995 -6.1000000000000005 306.4 -11.950000000000001Q303.5 -17.8 303.5 -26.1H318.79999999999995Q318.79999999999995 -22.900000000000002 319.54999999999995 -21.050000000000004Q320.29999999999995 -19.200000000000003 322.4 -18.5Q324.5 -17.8 328.4 -17.8H332.0V0.0ZM332.0 0.0V-17.8Q332.9 -17.8 333.45 -15.4Q334.0 -13.0 334.0 -9.0Q334.0 -4.9 333.45 -2.45Q332.9 0.0 332.0 0.0ZM288.4 0.0Q287.5 0.0 286.95 -2.45Q286.4 -4.9 286.4 -9.0Q286.4 -13.0 286.95 -15.4Q287.5 -17.8 288.4 -17.8ZM310.3 -62.900000000000006Q306.5 -62.900000000000006 304.0 -65.4Q301.5 -67.9 301.5 -71.7Q301.5 -75.60000000000001 304.0 -78.05000000000001Q306.5 -80.5 310.3 -80.5Q314.2 -80.5 316.65 -78.05000000000001Q319.1 -75.60000000000001 319.1 -71.7Q319.1 -67.9 316.65 -65.4Q314.2 -62.900000000000006 310.3 -62.900000000000006ZM332.0 0.0V-17.8H337.5Q341.5 -17.8 343.5 -18.5Q345.5 -19.200000000000003 346.3 -21.050000000000004Q347.1 -22.900000000000002 347.1 -26.1V-51.300000000000004H362.4V-26.1Q362.4 -17.8 359.5 -12.0Q356.6 -6.2 351.05 -3.15Q345.5 -0.1 337.5 0.0ZM372.0 0.0Q363.9 0.0 358.4 -3.0500000000000003Q352.9 -6.1000000000000005 350.0 -11.950000000000001Q347.1 -17.8 347.1 -26.1H362.4Q362.4 -22.900000000000002 363.15 -21.050000000000004Q363.9 -19.200000000000003 366.0 -18.5Q368.1 -17.8 372.0 -17.8H375.6V0.0ZM375.6 0.0V-17.8Q376.5 -17.8 377.05 -15.4Q377.6 -13.0 377.6 -9.0Q377.6 -4.9 377.05 -2.45Q376.5 0.0 375.6 0.0ZM332.0 0.0Q331.1 0.0 330.55 -2.45Q330.0 -4.9 330.0 -9.0Q330.0 -13.0 330.55 -15.4Q331.1 -17.8 332.0 -17.8ZM362.09999999999997 24.200000000000003Q359.0 24.200000000000003 356.95 22.150000000000002Q354.9 20.1 354.9 17.1Q354.9 13.9 356.95 11.850000000000001Q359.0 9.8 362.09999999999997 9.8Q365.2 9.8 367.25 11.850000000000001Q369.29999999999995 13.9 369.29999999999995 17.1Q369.29999999999995 20.1 367.25 22.150000000000002Q365.2 24.200000000000003 362.09999999999997 24.200000000000003ZM345.59999999999997 24.200000000000003Q342.5 24.200000000000003 340.45 22.150000000000002Q338.4 20.1 338.4 17.1Q338.4 13.9 340.45 11.850000000000001Q342.5 9.8 345.59999999999997 9.8Q348.7 9.8 350.75 11.850000000000001Q352.79999999999995 13.9 352.79999999999995 17.1Q352.79999999999995 20.1 350.75 22.150000000000002Q348.7 24.200000000000003 345.59999999999997 24.200000000000003ZM375.6 0.0V-17.8Q379.8 -17.8 382.75 -19.1Q385.70000000000005 -20.400000000000002 388.20000000000005 -23.200000000000003Q390.70000000000005 -26.0 393.40000000000003 -30.1Q395.90000000000003 -33.800000000000004 398.80000000000007 -37.550000000000004Q401.70000000000005 -41.300000000000004 405.20000000000005 -44.45Q408.70000000000005 -47.6 413.05000000000007 -49.5Q417.40000000000003 -51.400000000000006 422.90000000000003 -51.400000000000006Q428.5 -51.400000000000006 432.8 -49.050000000000004Q437.1 -46.7 440.0 -42.6Q442.90000000000003 -38.5 444.40000000000003 -33.05Q445.90000000000003 -27.6 445.90000000000003 -21.3Q445.90000000000003 -15.700000000000001 444.5 -9.25Q443.1 -2.8000000000000003 440.40000000000003 2.7L425.8 -3.7Q428.1 -7.7 429.3 -12.2Q430.5 -16.7 430.5 -21.3Q430.5 -27.8 428.45000000000005 -30.85Q426.40000000000003 -33.9 422.70000000000005 -33.9Q420.20000000000005 -33.9 417.6 -32.45Q415.0 -31.0 412.1 -27.9Q409.20000000000005 -24.8 405.90000000000003 -19.8Q401.3 -12.9 396.85 -8.55Q392.40000000000003 -4.2 387.40000000000003 -2.1Q382.40000000000003 0.0 375.6 0.0ZM439.6 -15.100000000000001 440.40000000000003 2.7Q430.5 3.3000000000000003 423.20000000000005 2.6Q415.90000000000003 1.9000000000000001 410.45000000000005 0.0Q405.0 -1.9000000000000001 400.75 -4.8Q396.5 -7.7 392.8 -11.5L403.0 -22.3Q406.40000000000003 -18.8 411.30000000000007 -17.05Q416.20000000000005 -15.3 423.1 -14.950000000000001Q430.0 -14.600000000000001 439.6 -15.100000000000001ZM375.6 0.0Q374.70000000000005 0.0 374.15000000000003 -2.45Q373.6 -4.9 373.6 -9.0Q373.6 -13.0 374.15000000000003 -15.4Q374.70000000000005 -17.8 375.6 -17.8Z"/><g transform="translate(110.61 389.80)"><g><g transform="translate(0 -1.752) scale(0.5031384615384615) translate(-7.5 -35.5)"><path d="M14 94l24-48 22 44" fill="none" stroke="#2557E8" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 90l24-48 24 48" fill="none" stroke="#1EC8E6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g><path transform="translate(55.36 29.20)" fill="#2557E8" d="M3.2800000000000002 0.0V-29.2H9.68V0.0ZM8.88 0.0V-5.44H21.64V0.0ZM8.88 -12.120000000000001V-17.56H20.72V-12.120000000000001ZM8.88 -23.76V-29.2H21.36V-23.76ZM33.440000000000005 0.0V-29.2H44.2L55.2 -5.32H56.56L55.760000000000005 -4.6000000000000005V-29.2H61.92V0.0H51.080000000000005L40.080000000000005 -23.88H38.720000000000006L39.52 -24.6V0.0ZM72.11999999999999 0.0 81.75999999999999 -29.2H92.36L102.36 0.0H95.56L87.47999999999999 -24.68L89.56 -23.84H84.39999999999999L86.56 -24.68L78.67999999999999 0.0ZM79.44 -7.24 81.44 -12.68H92.88L94.91999999999999 -7.24ZM127.36 0.0V-29.2H133.92V0.0ZM133.12 0.0V-5.76H145.36V0.0ZM156.16000000000003 0.0V-29.2H162.72V0.0ZM175.76000000000002 0.0V-29.2H186.52L197.52 -5.32H198.88000000000002L198.08 -4.6000000000000005V-29.2H204.24V0.0H193.40000000000003L182.4 -23.88H181.04000000000002L181.84000000000003 -24.6V0.0ZM236.4 0.0 226.32000000000002 -13.64H222.28000000000003L234.52 -29.2H242.04000000000002L231.04000000000002 -15.24L230.96 -18.080000000000002L244.32000000000002 0.0ZM217.20000000000002 0.0V-29.2H223.76000000000002V0.0Z"/></g></g></svg></a>
-<nav aria-label="Main"><a href="#about">About</a><a href="#services">Services</a><a href="#sectors">Who we serve</a><a href="#approach">Approach</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<nav aria-label="Main"><a href="#about">About</a><a href="#property">Property</a><a href="#services">Services</a><a href="#sectors">Who we serve</a><a href="#approach">Approach</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
 <a class="lang" href="index.html" hreflang="ar" lang="ar">العربية</a>
+<button class="menu" type="button" aria-label="Menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
 </div></header>
 
 <main id="top">
-<section class="band hero"><div class="wrap">
-<div>
+<section class="band hero"><div class="bg"><video id="bgv" muted loop playsinline preload="auto" src="hero.mp4" poster="hero.jpg" aria-hidden="true" tabindex="-1"></video></div><div class="wrap">
+<div class="copy">
 <h1>Your trusted gateway to doing business in Saudi Arabia</h1>
 <p>We guide local and foreign investors from the first idea to a licensed, operating company: formation, licensing, real estate brokerage, Premium Residency and advisory, all in one place.</p>
-<div class="ctas"><a class="btn" href="#contact"><i class="fa-solid fa-comments"></i>Request a consultation</a><a class="btn ghost" href="#services">Explore our services</a></div>
+<div class="ctas"><a class="btn" href="#contact"><i class="fa-solid fa-comments"></i>Request a consultation</a><a class="btn ghost" href="#property"><i class="fa-solid fa-house-chimney"></i>Find me a property</a><a class="btn ghost" href="#services">All services</a></div>
 <div class="facts"><span><i class="fa-solid fa-location-dot"></i>Saudi company, based in the Kingdom</span><span><i class="fa-solid fa-users"></i>Serving local &amp; foreign investors</span><span><i class="fa-solid fa-circle-check"></i>End-to-end service, idea to operation</span></div>
 </div>
-<div class="pics"><svg class="art" viewBox="0 0 600 540" role="img" aria-label="">
-<defs>
-<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fd6f3"/><stop offset="1" stop-color="#eef8fd"/></linearGradient>
-<linearGradient id="t1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5a9ccc"/><stop offset="1" stop-color="#3f86bb"/></linearGradient>
-<linearGradient id="arch" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3a6cf0"/><stop offset="1" stop-color="#1f4fd0"/></linearGradient>
-<clipPath id="in"><path d="M150 500 V250 A150 150 0 0 1 450 250 V500 Z"/></clipPath>
-</defs>
-<ellipse cx="300" cy="512" rx="270" ry="16" fill="#cde9f8"/>
-<g clip-path="url(#in)">
-<rect x="140" y="90" width="320" height="420" fill="url(#sky)"/>
-<circle cx="372" cy="214" r="34" fill="#fff" opacity=".9"/>
-<circle cx="372" cy="214" r="56" fill="#fff" opacity=".25"/>
-<g fill="#b9def3">
-<rect x="150" y="380" width="44" height="130"/><rect x="200" y="350" width="30" height="160"/><rect x="398" y="370" width="52" height="140"/><rect x="236" y="395" width="40" height="115"/>
-</g>
-<g fill="#8cc6ea">
-<path d="M262 500 V300 L284 270 L306 300 V500 Z"/>
-<rect x="330" y="330" width="46" height="180"/><rect x="176" y="410" width="52" height="100"/>
-</g>
-<g>
-<path d="M300 500 V236 Q300 196 322 168 Q344 196 344 236 V500 Z" fill="url(#t1)"/>
-<path d="M310 226 Q322 206 334 226 Z" fill="#eef8fd"/>
-<path d="M322 168 Q344 196 344 236 V500 H322 Z" fill="#2f78ad" opacity=".55"/>
-<rect x="380" y="300" width="40" height="210" fill="#5a9ccc"/><rect x="400" y="300" width="20" height="210" fill="#3f86bb"/>
-<rect x="210" y="430" width="70" height="80" fill="#5a9ccc"/><rect x="250" y="430" width="30" height="80" fill="#3f86bb"/>
-</g>
-<g fill="#eef8fd" opacity=".8">
-<rect x="386" y="316" width="8" height="10"/><rect x="404" y="316" width="8" height="10"/><rect x="386" y="338" width="8" height="10"/><rect x="404" y="338" width="8" height="10"/><rect x="386" y="360" width="8" height="10"/><rect x="404" y="360" width="8" height="10"/><rect x="386" y="382" width="8" height="10"/><rect x="404" y="382" width="8" height="10"/><rect x="386" y="404" width="8" height="10"/><rect x="404" y="404" width="8" height="10"/><rect x="386" y="426" width="8" height="10"/><rect x="404" y="426" width="8" height="10"/><rect x="386" y="448" width="8" height="10"/><rect x="404" y="448" width="8" height="10"/><rect x="386" y="470" width="8" height="10"/><rect x="404" y="470" width="8" height="10"/>
-</g>
-<rect x="140" y="470" width="320" height="40" fill="#cde9f8"/>
-<path d="M140 478 H460" stroke="#fff" stroke-width="3"/>
-</g>
-<path d="M150 500 V250 A150 150 0 0 1 450 250 V500" fill="none" stroke="url(#arch)" stroke-width="46"/>
-<path d="M127 500 V250 A173 173 0 0 1 300 77" fill="none" stroke="#fff" stroke-width="3" opacity=".45"/>
-<path d="M266 500 V430 A34 34 0 0 1 334 430 V500 Z" fill="#1EC8E6"/>
-<path d="M300 396 A34 34 0 0 1 334 430 V500 H300 Z" fill="#17b2d0"/>
-<g fill="#ffffff" stroke="#cde9f8" stroke-width="2">
-<rect x="30" y="140" width="128" height="58" rx="12"/><rect x="452" y="330" width="128" height="58" rx="12"/>
-</g>
-</svg><span class="chip" style="top:25.925925925925924%;height:10.74074074074074%;left:5%"><i class="fa-solid fa-file-signature"></i>Commercial reg.</span><span class="chip" style="top:61.111111111111114%;height:10.74074074074074%;right:3.3333333333333335%"><i class="fa-solid fa-circle-check"></i>Investment licence</span></div>
+</div><div class="play"><button id="pp" type="button"></button></div></section>
+
+<section class="band" id="property"><div class="wrap">
+<h2>We find the right property for you in Saudi Arabia</h2>
+<p class="lead">Real estate brokerage is one of our core services. Tell us what you are looking for and we do the searching.</p>
+<div class="prop"><div class="pc "><i class="fa-solid fa-house-chimney bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-house-chimney"></i></span><h3>A home for you and your family</h3><p>We search for a property that suits you and your family, based on the city, size and budget you set.</p><a class="btn" href="https://wa.me/966540601506?text=Hello%2C%20I%20am%20looking%20for%20a%20home%20for%20me%20and%20my%20family%20in%20Saudi%20Arabia" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Start on WhatsApp</a></div><div class="pc inv"><i class="fa-solid fa-chart-line bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-chart-line"></i></span><h3>An investment property</h3><p>We search for an investment property in Saudi Arabia that fits your goals and budget.</p><a class="btn" href="https://wa.me/966540601506?text=Hello%2C%20I%20am%20looking%20for%20an%20investment%20property%20in%20Saudi%20Arabia" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Start on WhatsApp</a></div></div>
+<form class="finder" id="finder" data-hi="Hello, I am looking for a property in Saudi Arabia"><div><h3>Request a property in under a minute</h3><p>Choose what you need and we prepare a WhatsApp message with the details.</p></div><fieldset><legend>Purpose</legend><label class="opt"><input type="radio" name="goal" value="Home for my family" checked><span>Home for my family</span></label><label class="opt"><input type="radio" name="goal" value="Investment"><span>Investment</span></label></fieldset><fieldset><legend>Request</legend><label class="opt"><input type="radio" name="deal" value="Buy" checked><span>Buy</span></label><label class="opt"><input type="radio" name="deal" value="Rent"><span>Rent</span></label></fieldset><label>Property type<select name="ptype"><option>Apartment</option><option>Villa</option><option>Land</option><option>Building</option><option>Office or shop</option><option>Not sure yet</option></select></label><label>City or district<input name="city" placeholder="e.g. North Riyadh"></label><label>Approximate budget<input name="budget" placeholder="In Saudi riyals"></label><button class="btn" type="submit"><i class="fa-brands fa-whatsapp"></i>Send request</button></form>
+<h3 class="sub">Also among our core services</h3>
+<div class="prop"><div class="pc lt"><i class="fa-solid fa-file-signature bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-file-signature"></i></span><h3>Company Formation &amp; Licensing</h3><p>For Saudi and foreign investors: MISA licences, commercial registration, articles of association and government registrations.</p><a class="btn" href="https://wa.me/966540601506?text=Hello%2C%20I%20would%20like%20help%20setting%20up%20a%20company%20in%20Saudi%20Arabia" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Ask on WhatsApp</a></div><div class="pc lt"><i class="fa-solid fa-passport bigi" aria-hidden="true"></i><span class="ic"><i class="fa-solid fa-passport"></i></span><h3>Premium Residency</h3><p>For investors and families: choosing the right category, preparing documents and following up until approval.</p><a class="btn" href="https://wa.me/966540601506?text=Hello%2C%20I%20would%20like%20help%20with%20Saudi%20Premium%20Residency" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Ask on WhatsApp</a></div></div>
 </div></section>
+
+<section class="band services" id="services"><div class="wrap">
+<h2>Our Services</h2>
+<div style="height:20px"></div>
+<div class="grid"><div class="card"><i class="fa-solid fa-building"></i><h3>Real Estate Brokerage</h3><p>Brokerage in buying, selling and leasing residential and commercial property, with advice on property investment.</p></div><div class="card"><i class="fa-solid fa-file-signature"></i><h3>Company Formation &amp; Licensing</h3><p>Setting up companies for Saudi and foreign investors: MISA licences, commercial registration, articles of association and government registrations.</p></div><div class="card"><i class="fa-solid fa-globe"></i><h3>Foreign Investment &amp; Restructuring</h3><p>Market entry for foreign companies, acquisitions and partnership structures, including document attestation and Apostille.</p></div><div class="card"><i class="fa-solid fa-chart-line"></i><h3>Investment Opportunities</h3><p>Identifying, evaluating and presenting promising investment opportunities, backed by feasibility studies and market insight.</p></div><div class="card"><i class="fa-solid fa-briefcase"></i><h3>Management Consulting</h3><p>Strategy, organisational structure, policies and procedures, and business plans that help companies run efficiently.</p></div><div class="card"><i class="fa-solid fa-helmet-safety"></i><h3>Contracting</h3><p>Delivering and managing contracting and construction projects through qualified teams and trusted partners.</p></div><div class="card"><i class="fa-solid fa-passport"></i><h3>Premium Residency</h3><p>Guiding investors and families through the Saudi Premium Residency: choosing the right category, preparing documents and following up until approval.</p></div></div>
+</div></section>
+
+<section class="gband"><h2>Authorities we deal with on your behalf</h2><div class="mq"><div class="gl"><span><i class="fa-solid fa-landmark"></i>Ministry of Investment (MISA)</span><span><i class="fa-solid fa-landmark"></i>Ministry of Commerce &amp; Saudi Business Center</span><span><i class="fa-solid fa-landmark"></i>Zakat, Tax and Customs Authority (ZATCA)</span><span><i class="fa-solid fa-landmark"></i>General Organization for Social Insurance (GOSI)</span><span><i class="fa-solid fa-landmark"></i>Qiwa</span><span><i class="fa-solid fa-landmark"></i>Real Estate General Authority (REGA)</span><span><i class="fa-solid fa-landmark"></i>Premium Residency Center</span><span><i class="fa-solid fa-landmark"></i>Ministry of Foreign Affairs (attestation)</span></div><div aria-hidden=true class="gl"><span><i class="fa-solid fa-landmark"></i>Ministry of Investment (MISA)</span><span><i class="fa-solid fa-landmark"></i>Ministry of Commerce &amp; Saudi Business Center</span><span><i class="fa-solid fa-landmark"></i>Zakat, Tax and Customs Authority (ZATCA)</span><span><i class="fa-solid fa-landmark"></i>General Organization for Social Insurance (GOSI)</span><span><i class="fa-solid fa-landmark"></i>Qiwa</span><span><i class="fa-solid fa-landmark"></i>Real Estate General Authority (REGA)</span><span><i class="fa-solid fa-landmark"></i>Premium Residency Center</span><span><i class="fa-solid fa-landmark"></i>Ministry of Foreign Affairs (attestation)</span></div></div></section>
 
 <section class="band about" id="about"><div class="wrap">
 <div><h2>About Us</h2><p>Mena Link is a Saudi business services and consulting firm that helps local and international investors establish, grow and manage their businesses in the Kingdom.</p><p>We combine in-depth knowledge of Saudi regulations with practical, hands-on execution, guiding clients from the first idea to a fully licensed, operating company.</p><p>Our work spans company formation, investment opportunities, management consulting, contracting, real estate brokerage and Premium Residency, giving clients one reliable partner at every stage of their journey.</p></div>
@@ -208,12 +304,6 @@ footer .fc{display:flex;flex-direction:column;gap:4px}
 <h2>Why invest in Saudi Arabia?</h2>
 <p class="lead">A large market and investor-friendly rules. We make the path shorter.</p>
 <div class="ksa"><div><i class="fa-solid fa-chart-line"></i><h3>A large, diversified economy</h3><p>Wide opportunities driven by Saudi Vision 2030.</p></div><div><i class="fa-solid fa-user-check"></i><h3>Full foreign ownership</h3><p>Foreign investors can own 100% in many activities.</p></div><div><i class="fa-solid fa-passport"></i><h3>Premium Residency</h3><p>Residency routes for investors, talent and their families.</p></div><div><i class="fa-solid fa-house"></i><h3>Property ownership</h3><p>Non-Saudis can own property under the applicable regulations.</p></div><div><i class="fa-solid fa-hand-holding-dollar"></i><h3>Support &amp; incentives</h3><p>Government programmes that support investors and simplify procedures.</p></div><div><i class="fa-solid fa-earth-asia"></i><h3>Strategic location</h3><p>A gateway between Asia, Africa and Europe.</p></div></div>
-</div></section>
-
-<section class="band services" id="services"><div class="wrap">
-<h2>Our Services</h2>
-<div style="height:20px"></div>
-<div class="grid"><div class="card"><i class="fa-solid fa-file-signature"></i><h3>Company Formation &amp; Licensing</h3><p>Setting up companies for Saudi and foreign investors: MISA licences, commercial registration, articles of association and government registrations.</p></div><div class="card"><i class="fa-solid fa-globe"></i><h3>Foreign Investment &amp; Restructuring</h3><p>Market entry for foreign companies, acquisitions and partnership structures, including document attestation and Apostille.</p></div><div class="card"><i class="fa-solid fa-chart-line"></i><h3>Investment Opportunities</h3><p>Identifying, evaluating and presenting promising investment opportunities, backed by feasibility studies and market insight.</p></div><div class="card"><i class="fa-solid fa-briefcase"></i><h3>Management Consulting</h3><p>Strategy, organisational structure, policies and procedures, and business plans that help companies run efficiently.</p></div><div class="card"><i class="fa-solid fa-helmet-safety"></i><h3>Contracting</h3><p>Delivering and managing contracting and construction projects through qualified teams and trusted partners.</p></div><div class="card"><i class="fa-solid fa-building"></i><h3>Real Estate Brokerage</h3><p>Brokerage in buying, selling and leasing residential and commercial property, with advice on property investment.</p></div><div class="card"><i class="fa-solid fa-passport"></i><h3>Premium Residency</h3><p>Guiding investors and families through the Saudi Premium Residency: choosing the right category, preparing documents and following up until approval.</p></div></div>
 </div></section>
 
 <section class="band" id="sectors"><div class="wrap">
@@ -235,15 +325,13 @@ Every step of your journey.</p></div>
 </div></section>
 
 <section class="band gov"><div class="wrap">
-<h2>Authorities we deal with on your behalf</h2>
-<div class="gl"><span>Ministry of Investment (MISA)</span><span>Ministry of Commerce &amp; Saudi Business Center</span><span>Zakat, Tax and Customs Authority (ZATCA)</span><span>General Organization for Social Insurance (GOSI)</span><span>Qiwa</span><span>Real Estate General Authority (REGA)</span><span>Premium Residency Center</span><span>Ministry of Foreign Affairs (attestation)</span></div>
-<h2 style="margin-top:56px">Clear fees from day one</h2>
+<h2>Clear fees from day one</h2>
 <div class="tr" style="margin-top:20px"><div><i class="fa-solid fa-file-contract"></i><h3>Written fee proposal</h3><p>You know the amount and scope before we start.</p></div><div><i class="fa-solid fa-list-check"></i><h3>Staged payments</h3><p>Each payment is tied to a completed stage.</p></div><div><i class="fa-solid fa-ban"></i><h3>No surprise fees</h3><p>No costs beyond what we agreed.</p></div></div>
 </div></section>
 
 <section class="band" id="faq"><div class="wrap faq">
 <h2>Frequently asked questions</h2>
-<details><summary>How long does company formation take?</summary><p>It depends on the company type, activity and shareholders' nationality. We give you a clear timeline before we start.</p></details><details><summary>Which documents are needed?</summary><p>It depends on your case. We send an exact list after the consultation and handle attestation of foreign documents.</p></details><details><summary>Are your fees fixed?</summary><p>Yes. We send a written fee proposal with the amount and payment stages, and add nothing outside it.</p></details><details><summary>Do you help with Premium Residency and property?</summary><p>Yes. We guide you to the right route, prepare documents and follow up until approval, and we handle buying, selling and leasing.</p></details><details><summary>Do you stay with us after formation?</summary><p>Yes. We support renewals, compliance and growth, with one point of contact.</p></details>
+<details><summary>How long does company formation take?</summary><p>From 2 to 4 weeks, depending on the type of company.</p></details><details><summary>Which documents are needed?</summary><p>It depends on your case. We send an exact list after the consultation and handle attestation of foreign documents.</p></details><details><summary>Are your fees fixed?</summary><p>Yes. We send a written fee proposal with the amount and payment stages, and add nothing outside it.</p></details><details><summary>Do you help with Premium Residency and property?</summary><p>Yes. We guide you to the right route, prepare documents and follow up until approval, and we handle buying, selling and leasing.</p></details><details><summary>Do you stay with us after formation?</summary><p>Yes. We support renewals, compliance and growth, with one point of contact.</p></details>
 </div></section>
 
 <section class="band contact" id="contact"><div class="wrap">
@@ -256,7 +344,8 @@ Every step of your journey.</p></div>
 <h3>Send us your request</h3>
 <label>Name<input id="n" name="name" autocomplete="name" required></label>
 <label>Mobile number<input id="p" name="phone" type="tel" autocomplete="tel" inputmode="tel" dir="ltr" placeholder="+966 5x xxx xxxx"></label>
-<label>Service needed<select id="sv" name="service"><option>Company Formation &amp; Licensing</option><option>Foreign Investment &amp; Restructuring</option><option>Investment Opportunities</option><option>Management Consulting</option><option>Contracting</option><option>Real Estate Brokerage</option><option>Premium Residency</option></select></label>
+<label>Service needed<select id="sv" name="service"><option>Real Estate Brokerage</option><option>Company Formation &amp; Licensing</option><option>Foreign Investment &amp; Restructuring</option><option>Investment Opportunities</option><option>Management Consulting</option><option>Contracting</option><option>Premium Residency</option></select></label>
+<div class="pair"><label>Contact language<select id="wl" name="lang"><option>English</option><option>العربية</option></select></label><label>Best time to contact you<select id="wt" name="time"><option>Any time</option><option>Morning</option><option>Midday</option><option>Evening</option></select></label></div>
 <label>Request details<textarea id="m" name="message"></textarea></label>
 <button class="btn" type="submit"><i class="fa-brands fa-whatsapp"></i>Prepare message</button>
 <div id="ok" role="status"><span>Your message is ready. Tap to send it on WhatsApp:</span><a class="btn" id="wa" href="https://wa.me/966540601506" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>Send on WhatsApp</a></div>
@@ -264,10 +353,11 @@ Every step of your journey.</p></div>
 </div></section>
 </main>
 
+<div class="dock"><a href="tel:+966540601506" aria-label="Call"><i class="fa-solid fa-phone"></i></a><a href="mailto:info@menalink.sa" aria-label="Email"><i class="fa-solid fa-envelope"></i></a></div>
 <a class="fab" href="https://wa.me/966540601506" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
 <footer class="band" style="padding-block:32px"><div class="wrap">
 <a class="brand" href="#top" aria-label="MENA LINK"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 521 459" aria-hidden="true" xmlns:c2pa="http://c2pa.org/manifest"><g transform="translate(121.35000000000005 40) scale(2.6) translate(-7.5 -35.5)"><path d="M14 94l24-48 22 44" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 90l24-48 24 48" fill="none" stroke="#1EC8E6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g><path transform="translate(35.00 339.60)" fill="#fff" d="M85.60000000000001 0.0V-17.8H105.30000000000001V0.0ZM37.300000000000004 0.0Q29.0 0.0 22.9 -2.4000000000000004Q16.8 -4.800000000000001 12.8 -8.850000000000001Q8.8 -12.9 6.9 -18.1Q5.0 -23.3 5.0 -28.900000000000002Q5.0 -34.2 6.55 -39.5Q8.1 -44.800000000000004 11.200000000000001 -49.6L23.200000000000003 -44.2Q21.5 -40.7 20.65 -37.5Q19.8 -34.300000000000004 19.8 -31.400000000000002Q19.8 -27.200000000000003 21.700000000000003 -24.150000000000002Q23.6 -21.1 27.400000000000002 -19.450000000000003Q31.200000000000003 -17.8 37.0 -17.8H78.2V-86.60000000000001H93.60000000000001V0.0ZM105.30000000000001 0.0V-17.8Q106.2 -17.8 106.75 -15.4Q107.30000000000001 -13.0 107.30000000000001 -9.0Q107.30000000000001 -4.9 106.75 -2.45Q106.2 0.0 105.30000000000001 0.0ZM37.7 -40.2V-48.7Q42.400000000000006 -48.7 47.650000000000006 -49.3Q52.900000000000006 -49.9 56.300000000000004 -50.800000000000004L55.400000000000006 -48.4L44.7 -52.50000000000001Q42.0 -53.50000000000001 40.7 -55.35Q39.400000000000006 -57.199999999999996 39.400000000000006 -59.199999999999996Q39.400000000000006 -62.9 41.900000000000006 -66.4Q44.400000000000006 -69.9 48.85000000000001 -72.35000000000001Q53.300000000000004 -74.80000000000001 59.400000000000006 -74.80000000000001V-65.4Q55.2 -65.4 52.1 -63.900000000000006Q49.0 -62.4 47.3 -60.15Q45.6 -57.9 45.6 -55.6L43.1 -62.4L56.60000000000001 -57.199999999999996Q60.0 -55.9 61.300000000000004 -53.9Q62.60000000000001 -51.9 62.60000000000001 -50.300000000000004Q62.60000000000001 -48.4 61.7 -46.65Q60.800000000000004 -44.9 58.25 -43.4Q55.7 -41.9 50.75 -41.05Q45.800000000000004 -40.2 37.7 -40.2ZM105.30000000000001 0.0V-17.8H110.80000000000001Q114.80000000000001 -17.8 116.80000000000001 -18.5Q118.80000000000001 -19.200000000000003 119.60000000000001 -21.050000000000004Q120.4 -22.900000000000002 120.4 -26.1V-51.300000000000004H135.70000000000002V-26.1Q135.70000000000002 -17.8 132.8 -12.0Q129.9 -6.2 124.35000000000001 -3.15Q118.80000000000001 -0.1 110.80000000000001 0.0ZM145.3 0.0Q137.20000000000002 0.0 131.70000000000002 -3.0500000000000003Q126.20000000000002 -6.1000000000000005 123.30000000000001 -11.950000000000001Q120.4 -17.8 120.4 -26.1H135.70000000000002Q135.70000000000002 -22.900000000000002 136.45000000000002 -21.050000000000004Q137.20000000000002 -19.200000000000003 139.3 -18.5Q141.4 -17.8 145.3 -17.8H148.9V0.0ZM148.9 0.0V-17.8Q149.8 -17.8 150.35000000000002 -15.4Q150.9 -13.0 150.9 -9.0Q150.9 -4.9 150.35000000000002 -2.45Q149.8 0.0 148.9 0.0ZM105.30000000000001 0.0Q104.4 0.0 103.85000000000001 -2.45Q103.30000000000001 -4.9 103.30000000000001 -9.0Q103.30000000000001 -13.0 103.85000000000001 -15.4Q104.4 -17.8 105.30000000000001 -17.8ZM127.2 -62.900000000000006Q123.4 -62.900000000000006 120.9 -65.4Q118.4 -67.9 118.4 -71.7Q118.4 -75.60000000000001 120.9 -78.05000000000001Q123.4 -80.5 127.2 -80.5Q131.1 -80.5 133.55 -78.05000000000001Q136.0 -75.60000000000001 136.0 -71.7Q136.0 -67.9 133.55 -65.4Q131.1 -62.900000000000006 127.2 -62.900000000000006ZM148.9 0.0V-17.8H154.4Q158.4 -17.8 160.4 -18.5Q162.4 -19.200000000000003 163.2 -21.050000000000004Q164.0 -22.900000000000002 164.0 -26.1V-51.300000000000004H179.3V-26.1Q179.3 -17.8 176.4 -12.0Q173.5 -6.2 167.95 -3.15Q162.4 -0.1 154.4 0.0ZM188.9 0.0Q180.8 0.0 175.3 -3.0500000000000003Q169.8 -6.1000000000000005 166.9 -11.950000000000001Q164.0 -17.8 164.0 -26.1H179.3Q179.3 -22.900000000000002 180.05 -21.050000000000004Q180.8 -19.200000000000003 182.9 -18.5Q185.0 -17.8 188.9 -17.8H192.5V0.0ZM192.5 0.0V-17.8Q193.4 -17.8 193.95 -15.4Q194.5 -13.0 194.5 -9.0Q194.5 -4.9 193.95 -2.45Q193.4 0.0 192.5 0.0ZM148.9 0.0Q148.0 0.0 147.45 -2.45Q146.9 -4.9 146.9 -9.0Q146.9 -13.0 147.45 -15.4Q148.0 -17.8 148.9 -17.8ZM179.0 24.200000000000003Q175.9 24.200000000000003 173.85000000000002 22.150000000000002Q171.8 20.1 171.8 17.1Q171.8 13.9 173.85000000000002 11.850000000000001Q175.9 9.8 179.0 9.8Q182.10000000000002 9.8 184.15000000000003 11.850000000000001Q186.20000000000002 13.9 186.20000000000002 17.1Q186.20000000000002 20.1 184.15000000000003 22.150000000000002Q182.10000000000002 24.200000000000003 179.0 24.200000000000003ZM162.5 24.200000000000003Q159.4 24.200000000000003 157.35000000000002 22.150000000000002Q155.3 20.1 155.3 17.1Q155.3 13.9 157.35000000000002 11.850000000000001Q159.4 9.8 162.5 9.8Q165.60000000000002 9.8 167.65000000000003 11.850000000000001Q169.70000000000002 13.9 169.70000000000002 17.1Q169.70000000000002 20.1 167.65000000000003 22.150000000000002Q165.60000000000002 24.200000000000003 162.5 24.200000000000003ZM192.5 0.0V-17.8H206.7V-86.60000000000001H222.1V0.0ZM192.5 0.0Q191.6 0.0 191.05 -2.45Q190.5 -4.9 190.5 -9.0Q190.5 -13.0 191.05 -15.4Q191.6 -17.8 192.5 -17.8ZM276.7 0.0V-17.8H288.4V0.0ZM261.9 0.0V-86.60000000000001H277.3V0.0ZM288.4 0.0V-17.8Q289.3 -17.8 289.85 -15.4Q290.4 -13.0 290.4 -9.0Q290.4 -4.9 289.85 -2.45Q289.3 0.0 288.4 0.0ZM288.4 0.0V-17.8H293.9Q297.9 -17.8 299.9 -18.5Q301.9 -19.200000000000003 302.7 -21.050000000000004Q303.5 -22.900000000000002 303.5 -26.1V-51.300000000000004H318.79999999999995V-26.1Q318.79999999999995 -17.8 315.9 -12.0Q313.0 -6.2 307.45 -3.15Q301.9 -0.1 293.9 0.0ZM328.4 0.0Q320.29999999999995 0.0 314.79999999999995 -3.0500000000000003Q309.29999999999995 -6.1000000000000005 306.4 -11.950000000000001Q303.5 -17.8 303.5 -26.1H318.79999999999995Q318.79999999999995 -22.900000000000002 319.54999999999995 -21.050000000000004Q320.29999999999995 -19.200000000000003 322.4 -18.5Q324.5 -17.8 328.4 -17.8H332.0V0.0ZM332.0 0.0V-17.8Q332.9 -17.8 333.45 -15.4Q334.0 -13.0 334.0 -9.0Q334.0 -4.9 333.45 -2.45Q332.9 0.0 332.0 0.0ZM288.4 0.0Q287.5 0.0 286.95 -2.45Q286.4 -4.9 286.4 -9.0Q286.4 -13.0 286.95 -15.4Q287.5 -17.8 288.4 -17.8ZM310.3 -62.900000000000006Q306.5 -62.900000000000006 304.0 -65.4Q301.5 -67.9 301.5 -71.7Q301.5 -75.60000000000001 304.0 -78.05000000000001Q306.5 -80.5 310.3 -80.5Q314.2 -80.5 316.65 -78.05000000000001Q319.1 -75.60000000000001 319.1 -71.7Q319.1 -67.9 316.65 -65.4Q314.2 -62.900000000000006 310.3 -62.900000000000006ZM332.0 0.0V-17.8H337.5Q341.5 -17.8 343.5 -18.5Q345.5 -19.200000000000003 346.3 -21.050000000000004Q347.1 -22.900000000000002 347.1 -26.1V-51.300000000000004H362.4V-26.1Q362.4 -17.8 359.5 -12.0Q356.6 -6.2 351.05 -3.15Q345.5 -0.1 337.5 0.0ZM372.0 0.0Q363.9 0.0 358.4 -3.0500000000000003Q352.9 -6.1000000000000005 350.0 -11.950000000000001Q347.1 -17.8 347.1 -26.1H362.4Q362.4 -22.900000000000002 363.15 -21.050000000000004Q363.9 -19.200000000000003 366.0 -18.5Q368.1 -17.8 372.0 -17.8H375.6V0.0ZM375.6 0.0V-17.8Q376.5 -17.8 377.05 -15.4Q377.6 -13.0 377.6 -9.0Q377.6 -4.9 377.05 -2.45Q376.5 0.0 375.6 0.0ZM332.0 0.0Q331.1 0.0 330.55 -2.45Q330.0 -4.9 330.0 -9.0Q330.0 -13.0 330.55 -15.4Q331.1 -17.8 332.0 -17.8ZM362.09999999999997 24.200000000000003Q359.0 24.200000000000003 356.95 22.150000000000002Q354.9 20.1 354.9 17.1Q354.9 13.9 356.95 11.850000000000001Q359.0 9.8 362.09999999999997 9.8Q365.2 9.8 367.25 11.850000000000001Q369.29999999999995 13.9 369.29999999999995 17.1Q369.29999999999995 20.1 367.25 22.150000000000002Q365.2 24.200000000000003 362.09999999999997 24.200000000000003ZM345.59999999999997 24.200000000000003Q342.5 24.200000000000003 340.45 22.150000000000002Q338.4 20.1 338.4 17.1Q338.4 13.9 340.45 11.850000000000001Q342.5 9.8 345.59999999999997 9.8Q348.7 9.8 350.75 11.850000000000001Q352.79999999999995 13.9 352.79999999999995 17.1Q352.79999999999995 20.1 350.75 22.150000000000002Q348.7 24.200000000000003 345.59999999999997 24.200000000000003ZM375.6 0.0V-17.8Q379.8 -17.8 382.75 -19.1Q385.70000000000005 -20.400000000000002 388.20000000000005 -23.200000000000003Q390.70000000000005 -26.0 393.40000000000003 -30.1Q395.90000000000003 -33.800000000000004 398.80000000000007 -37.550000000000004Q401.70000000000005 -41.300000000000004 405.20000000000005 -44.45Q408.70000000000005 -47.6 413.05000000000007 -49.5Q417.40000000000003 -51.400000000000006 422.90000000000003 -51.400000000000006Q428.5 -51.400000000000006 432.8 -49.050000000000004Q437.1 -46.7 440.0 -42.6Q442.90000000000003 -38.5 444.40000000000003 -33.05Q445.90000000000003 -27.6 445.90000000000003 -21.3Q445.90000000000003 -15.700000000000001 444.5 -9.25Q443.1 -2.8000000000000003 440.40000000000003 2.7L425.8 -3.7Q428.1 -7.7 429.3 -12.2Q430.5 -16.7 430.5 -21.3Q430.5 -27.8 428.45000000000005 -30.85Q426.40000000000003 -33.9 422.70000000000005 -33.9Q420.20000000000005 -33.9 417.6 -32.45Q415.0 -31.0 412.1 -27.9Q409.20000000000005 -24.8 405.90000000000003 -19.8Q401.3 -12.9 396.85 -8.55Q392.40000000000003 -4.2 387.40000000000003 -2.1Q382.40000000000003 0.0 375.6 0.0ZM439.6 -15.100000000000001 440.40000000000003 2.7Q430.5 3.3000000000000003 423.20000000000005 2.6Q415.90000000000003 1.9000000000000001 410.45000000000005 0.0Q405.0 -1.9000000000000001 400.75 -4.8Q396.5 -7.7 392.8 -11.5L403.0 -22.3Q406.40000000000003 -18.8 411.30000000000007 -17.05Q416.20000000000005 -15.3 423.1 -14.950000000000001Q430.0 -14.600000000000001 439.6 -15.100000000000001ZM375.6 0.0Q374.70000000000005 0.0 374.15000000000003 -2.45Q373.6 -4.9 373.6 -9.0Q373.6 -13.0 374.15000000000003 -15.4Q374.70000000000005 -17.8 375.6 -17.8Z"/><g transform="translate(110.61 389.80)"><g><g transform="translate(0 -1.752) scale(0.5031384615384615) translate(-7.5 -35.5)"><path d="M14 94l24-48 22 44" fill="none" stroke="#fff" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 90l24-48 24 48" fill="none" stroke="#1EC8E6" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/></g><path transform="translate(55.36 29.20)" fill="#fff" d="M3.2800000000000002 0.0V-29.2H9.68V0.0ZM8.88 0.0V-5.44H21.64V0.0ZM8.88 -12.120000000000001V-17.56H20.72V-12.120000000000001ZM8.88 -23.76V-29.2H21.36V-23.76ZM33.440000000000005 0.0V-29.2H44.2L55.2 -5.32H56.56L55.760000000000005 -4.6000000000000005V-29.2H61.92V0.0H51.080000000000005L40.080000000000005 -23.88H38.720000000000006L39.52 -24.6V0.0ZM72.11999999999999 0.0 81.75999999999999 -29.2H92.36L102.36 0.0H95.56L87.47999999999999 -24.68L89.56 -23.84H84.39999999999999L86.56 -24.68L78.67999999999999 0.0ZM79.44 -7.24 81.44 -12.68H92.88L94.91999999999999 -7.24ZM127.36 0.0V-29.2H133.92V0.0ZM133.12 0.0V-5.76H145.36V0.0ZM156.16000000000003 0.0V-29.2H162.72V0.0ZM175.76000000000002 0.0V-29.2H186.52L197.52 -5.32H198.88000000000002L198.08 -4.6000000000000005V-29.2H204.24V0.0H193.40000000000003L182.4 -23.88H181.04000000000002L181.84000000000003 -24.6V0.0ZM236.4 0.0 226.32000000000002 -13.64H222.28000000000003L234.52 -29.2H242.04000000000002L231.04000000000002 -15.24L230.96 -18.080000000000002L244.32000000000002 0.0ZM217.20000000000002 0.0V-29.2H223.76000000000002V0.0Z"/></g></g></svg></a>
-<nav class="fl" aria-label="Links"><a href="#about">About</a><a href="#services">Services</a><a href="#sectors">Who we serve</a><a href="#approach">Approach</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<nav class="fl" aria-label="Links"><a href="#about">About</a><a href="#property">Property</a><a href="#services">Services</a><a href="#sectors">Who we serve</a><a href="#approach">Approach</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
 <span class="fc"><a href="https://wa.me/966540601506" dir="ltr">+966 54 060 1506</a><a href="mailto:info@menalink.sa">info@menalink.sa</a></span>
 <span>© 2026 MENA LINK. All rights reserved</span>
 </div></footer>
@@ -279,11 +369,35 @@ const v = (id) => document.getElementById(id).value.trim();
 f.addEventListener('submit', (e) => {
   e.preventDefault();
   if (!v('n')) { document.getElementById('n').focus(); return; }
-  const lines = ["Hello, I would like a service from Mena Link", "Name" + ': ' + v('n'), v('p') && "Mobile number" + ': ' + v('p'), "Service needed" + ': ' + v('sv'), v('m')].filter(Boolean);
+  const lines = ["Hello, I would like a service from Mena Link", "Name" + ': ' + v('n'), v('p') && "Mobile number" + ': ' + v('p'), "Service needed" + ': ' + v('sv'), 'Contact language: ' + v('wl'), 'Best time to contact you: ' + v('wt'), v('m')].filter(Boolean);
   wa.href = 'https://wa.me/966540601506?text=' + encodeURIComponent(lines.join('\n'));
   ok.classList.add('on');
   wa.focus();
 });
+}
+</script>
+<script>
+{
+const T={play:'Play video',pause:'Pause video'};
+const v=document.getElementById('bgv'),b=document.getElementById('pp');
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;let stop=calm;
+const icon=()=>{b.innerHTML='<i class="fa-solid fa-'+(v.paused?'play':'pause')+'"></i>';b.setAttribute('aria-label',v.paused?T.play:T.pause)};
+v.addEventListener('play',icon);v.addEventListener('pause',icon);
+b.onclick=()=>{stop=!v.paused;stop?v.pause():v.play().catch(()=>{})};
+if(!stop)v.play().catch(()=>{});icon();
+const F=document.getElementById('finder');
+F.onsubmit=e=>{e.preventDefault();const L=[F.dataset.hi],d=new FormData(F);
+F.querySelectorAll('fieldset').forEach(x=>L.push(x.querySelector('legend').textContent+': '+x.querySelector(':checked').value));
+F.querySelectorAll('label:not(.opt)').forEach(x=>{const i=x.querySelector('input,select');if(i.value.trim())L.push(x.firstChild.textContent+': '+i.value.trim())});
+window.open('https://wa.me/966540601506?text='+encodeURIComponent(L.join('\n')),'_blank','noopener')};
+const m=document.querySelector('.menu'),n=document.querySelector('header nav');
+const open=o=>{n.classList.toggle('open',o);m.setAttribute('aria-expanded',o)};
+m.onclick=()=>open(!n.classList.contains('open'));n.onclick=()=>open(false);
+addEventListener('keydown',e=>{if(e.key=='Escape')open(false)});
+if(!calm&&'IntersectionObserver'in window){
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);setTimeout(()=>e.target.classList.remove('rv','in'),1100)}}),{rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('main section:not(.hero) h2,.card,.pc,.sec div,.ksa>div,.vm>div,.wg>div,.steps>div,.tr>div,details,form').forEach(e=>{if(e.getBoundingClientRect().top>innerHeight){e.classList.add('rv');io.observe(e)}});
+}
 }
 </script>
 </body>
